@@ -1,0 +1,39 @@
+.search-form{
+    display:flex;
+    justify-content:center;
+    margin:20px;
+}
+
+.search-form input{
+    width:300px;
+    padding:12px;
+    border-radius:8px 0 0 8px;
+    border:none;
+}
+
+.search-form button{
+    padding:12px 20px;
+    background:#0f766e;
+    color:white;
+    border:none;
+    border-radius:0 8px 8px 0;
+    cursor:pointer;
+}
+
+.pagination{
+    text-align:center;
+    margin:30px;
+}
+
+.pagination a{
+    background:#0f766e;
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    margin:5px;
+    border-radius:8px;
+}
+
+.pagination a:hover{
+    background:#134e4a;
+}
